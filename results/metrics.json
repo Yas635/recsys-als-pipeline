@@ -1,0 +1,283 @@
+{
+  "engine": "numpy",
+  "n_users": 3000,
+  "n_items": 1500,
+  "n_ratings": 195877,
+  "split_sizes": {
+    "train": 138487,
+    "test": 37978,
+    "val": 19412
+  },
+  "config": {
+    "rank": 16,
+    "reg": 2.0,
+    "alpha": 10.0
+  },
+  "tuning": [
+    {
+      "rank": 8,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "precision@10": 0.0394,
+      "recall@10": 0.1094,
+      "ndcg@10": 0.0843,
+      "map@10": 0.0466,
+      "hit_rate@10": 0.3178,
+      "catalog_coverage": 0.1873,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 8,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "precision@10": 0.0384,
+      "recall@10": 0.1061,
+      "ndcg@10": 0.082,
+      "map@10": 0.0453,
+      "hit_rate@10": 0.3111,
+      "catalog_coverage": 0.2333,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 8,
+      "reg": 0.5,
+      "alpha": 20.0,
+      "precision@10": 0.0362,
+      "recall@10": 0.1009,
+      "ndcg@10": 0.0767,
+      "map@10": 0.0416,
+      "hit_rate@10": 0.2994,
+      "catalog_coverage": 0.3087,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 8,
+      "reg": 2.0,
+      "alpha": 5.0,
+      "precision@10": 0.0344,
+      "recall@10": 0.1016,
+      "ndcg@10": 0.0777,
+      "map@10": 0.044,
+      "hit_rate@10": 0.2898,
+      "catalog_coverage": 0.0833,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 8,
+      "reg": 2.0,
+      "alpha": 10.0,
+      "precision@10": 0.0384,
+      "recall@10": 0.1072,
+      "ndcg@10": 0.084,
+      "map@10": 0.0472,
+      "hit_rate@10": 0.313,
+      "catalog_coverage": 0.2893,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 8,
+      "reg": 2.0,
+      "alpha": 20.0,
+      "precision@10": 0.0375,
+      "recall@10": 0.1036,
+      "ndcg@10": 0.0805,
+      "map@10": 0.0444,
+      "hit_rate@10": 0.3045,
+      "catalog_coverage": 0.3627,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "precision@10": 0.0371,
+      "recall@10": 0.103,
+      "ndcg@10": 0.0792,
+      "map@10": 0.0437,
+      "hit_rate@10": 0.3001,
+      "catalog_coverage": 0.3113,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "precision@10": 0.0345,
+      "recall@10": 0.0982,
+      "ndcg@10": 0.0741,
+      "map@10": 0.0403,
+      "hit_rate@10": 0.2872,
+      "catalog_coverage": 0.374,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 0.5,
+      "alpha": 20.0,
+      "precision@10": 0.0319,
+      "recall@10": 0.0925,
+      "ndcg@10": 0.0671,
+      "map@10": 0.0357,
+      "hit_rate@10": 0.2729,
+      "catalog_coverage": 0.492,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 2.0,
+      "alpha": 5.0,
+      "precision@10": 0.0337,
+      "recall@10": 0.1011,
+      "ndcg@10": 0.0759,
+      "map@10": 0.0426,
+      "hit_rate@10": 0.2832,
+      "catalog_coverage": 0.0467,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 2.0,
+      "alpha": 10.0,
+      "precision@10": 0.0393,
+      "recall@10": 0.1088,
+      "ndcg@10": 0.0848,
+      "map@10": 0.0472,
+      "hit_rate@10": 0.3156,
+      "catalog_coverage": 0.48,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 16,
+      "reg": 2.0,
+      "alpha": 20.0,
+      "precision@10": 0.0366,
+      "recall@10": 0.1009,
+      "ndcg@10": 0.0773,
+      "map@10": 0.042,
+      "hit_rate@10": 0.2986,
+      "catalog_coverage": 0.604,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "precision@10": 0.0317,
+      "recall@10": 0.0899,
+      "ndcg@10": 0.0664,
+      "map@10": 0.0355,
+      "hit_rate@10": 0.2659,
+      "catalog_coverage": 0.4427,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "precision@10": 0.029,
+      "recall@10": 0.085,
+      "ndcg@10": 0.0602,
+      "map@10": 0.0315,
+      "hit_rate@10": 0.2505,
+      "catalog_coverage": 0.5347,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 0.5,
+      "alpha": 20.0,
+      "precision@10": 0.0253,
+      "recall@10": 0.077,
+      "ndcg@10": 0.0535,
+      "map@10": 0.0279,
+      "hit_rate@10": 0.2247,
+      "catalog_coverage": 0.6667,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 2.0,
+      "alpha": 5.0,
+      "precision@10": 0.0336,
+      "recall@10": 0.0996,
+      "ndcg@10": 0.0761,
+      "map@10": 0.043,
+      "hit_rate@10": 0.2832,
+      "catalog_coverage": 0.0687,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 2.0,
+      "alpha": 10.0,
+      "precision@10": 0.0389,
+      "recall@10": 0.1063,
+      "ndcg@10": 0.0823,
+      "map@10": 0.0451,
+      "hit_rate@10": 0.3097,
+      "catalog_coverage": 0.6487,
+      "n_users_evaluated": 2719
+    },
+    {
+      "rank": 32,
+      "reg": 2.0,
+      "alpha": 20.0,
+      "precision@10": 0.0345,
+      "recall@10": 0.0937,
+      "ndcg@10": 0.0703,
+      "map@10": 0.0374,
+      "hit_rate@10": 0.2817,
+      "catalog_coverage": 0.7807,
+      "n_users_evaluated": 2719
+    }
+  ],
+  "test": {
+    "als": {
+      "precision@10": 0.0816,
+      "recall@10": 0.1276,
+      "ndcg@10": 0.1328,
+      "map@10": 0.0685,
+      "hit_rate@10": 0.5147,
+      "catalog_coverage": 0.4453,
+      "n_users_evaluated": 2885
+    },
+    "popularity": {
+      "precision@10": 0.0661,
+      "recall@10": 0.1116,
+      "ndcg@10": 0.1156,
+      "map@10": 0.0604,
+      "hit_rate@10": 0.4631,
+      "catalog_coverage": 0.0313,
+      "n_users_evaluated": 2885
+    },
+    "random": {
+      "precision@10": 0.005,
+      "recall@10": 0.0084,
+      "ndcg@10": 0.0067,
+      "map@10": 0.0026,
+      "hit_rate@10": 0.0489,
+      "catalog_coverage": 1.0,
+      "n_users_evaluated": 2885
+    }
+  },
+  "segments": {
+    "peu_actifs": {
+      "n_users": 980,
+      "als_ndcg@10": 0.0958,
+      "popularity_ndcg@10": 0.0957
+    },
+    "actifs": {
+      "n_users": 943,
+      "als_ndcg@10": 0.1205,
+      "popularity_ndcg@10": 0.1051
+    },
+    "tres_actifs": {
+      "n_users": 962,
+      "als_ndcg@10": 0.1827,
+      "popularity_ndcg@10": 0.1461
+    }
+  },
+  "k": 10,
+  "min_rating": 4.0,
+  "seconds": 20.0
+}

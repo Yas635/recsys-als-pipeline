@@ -1,0 +1,11 @@
+pyspark>=3.5,<4        # nécessite Java 17
+setuptools>=68         # PySpark 3.5 importe `distutils`, absent de Python 3.12 sans setuptools
+pandas>=2.0,<3
+pyarrow>=14
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+fastapi>=0.110
+uvicorn[standard]>=0.27
+httpx>=0.27            # tests de l'API
+pytest>=7.0

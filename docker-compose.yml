@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+
+  # Relance le pipeline avec Spark : docker compose --profile spark run --rm spark-pipeline
+  spark-pipeline:
+    build: .
+    profiles: ["spark"]
+    command: python -m recsys.run --engine spark --out results
+    volumes:
+      - ./results:/app/results
